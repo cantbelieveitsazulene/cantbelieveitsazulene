@@ -1,10 +1,10 @@
 <img src="https://github.com/ypx13/ypx13/blob/main/azurepeek.png" align="right" width="110" alt="azure peeking" style="margin-top: -10px;" />
 
-# `ypx.13/readme.md    🗕 🗖 🗙`
+# `✶◟azu/readme.md    🗕 🗖 🗙`
 
 > **"niche of niche."**
 
-welcome welcome! you might already know me from my socials, youtube, github, or discord. i'm **ypx.13** (or just **yp**). i build niche desktop apps in categories you didn't know you needed on your desktop — until now ;)
+welcome welcome! you might already know me from my socials, youtube, github, or discord. i'm **cantbelieveitsazulene** (or just **azu**). i build niche desktop apps in categories you didn't know you needed on your desktop — until now ;)
 
 ---
 
