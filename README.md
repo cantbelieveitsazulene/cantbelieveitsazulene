@@ -1,16 +1,16 @@
-<img src="https://github.com/ypx13/ypx13/blob/main/azurepeek.png" align="right" width="110" alt="azure peeking" style="margin-top: -10px;" />
+<img src="https://github.com/icantbelieveitsazulene/icantbelieveitsazulene/blob/main/azurepeek.png" align="right" width="110" alt="azure peeking" style="margin-top: -10px;" />
 
 # `✶◟azu/readme.md    🗕 🗖 🗙`
 
 > **"niche of niche."**
 
-welcome welcome! you might already know me from my socials, youtube, github, or discord. i'm **cantbelieveitsazulene** (or just **azu**). i build niche desktop apps in categories you didn't know you needed on your desktop — until now ;)
+welcome welcome! you might already know me from my socials, youtube, github, or discord. i'm **icantbelieveitsazulene** (or just **azu**). i build niche desktop apps in categories you didn't know you needed on your desktop — until now ;)
 
 ---
 
 ### `[ WORK ]`
 
-- working on updates for **[TaskTile](https://github.com/ypx13/TaskTile)**
+- working on updates for **[TaskTile](https://github.com/icantbelieveitsazulene/TaskTile)**
 - building my website, this profile acts as one for now
 
 ---
@@ -36,7 +36,7 @@ welcome welcome! you might already know me from my socials, youtube, github, or 
 
 ### `[ [[BIGSHOTS]] ]`
 
-* <img src="https://raw.githubusercontent.com/ypx13/TaskTile/refs/heads/main/Assets/newicon.png" width="20" height="20" align="center" /> **[TaskTile](https://github.com/ypx13/TaskTile)** — a truly tactile (ba dum tssh ;D) windows taskbar utility!
+* <img src="https://raw.githubusercontent.com/icantbelieveitsazulene/TaskTile/refs/heads/main/Assets/newicon.png" width="20" height="20" align="center" /> **[TaskTile](https://github.com/icantbelieveitsazulene/TaskTile)** — a truly tactile (ba dum tssh ;D) windows taskbar utility!
 
 ### `[ SYSTEM ]`
 
